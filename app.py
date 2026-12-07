@@ -15,7 +15,7 @@ if mail:
         mail1.append(mail)
         text = bow_model.transform(mail1).toarray()
         result = model.predict(text)
-        st.success("your mail is :" + result)
+        st.success("your mail is :" + str(result))
 
 else:
     st.write("Please enter email")
